@@ -1,0 +1,32 @@
+act_layer: GELU
+attn_cr:
+- 0
+- 0
+- 0.215
+attn_ipg:
+- 0
+- 0
+- 32
+attn_sr:
+- 0
+- 0
+- 1
+depths:
+- 2
+- 5
+- 6
+dims:
+- 128
+- 256
+- 320
+final_feature: null
+mlp_ratio: 2
+patch_size: 16
+qk_dim:
+- 0
+- 0
+- 16
+type:
+- c
+- c
+- a

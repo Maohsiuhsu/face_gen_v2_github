@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*/__pycache__/
+*.pyc
+
+# Logs
+*.log
+*.out
+*.err
+
+# Backup / compressed files
+*.zip
+*.rar
+*.7z
+
+# Runtime outputs
+outputs/
+results/
+runs/
+wandb/
+.cache/
+
+# Large training cache
+model_weights/H200_syncflip/control_cache/
+
+# Old checkpoints
+model_weights/H200_syncflip/checkpoint-22000/
+model_weights/H200_syncflip/checkpoint-24000/
+model_weights/H200_syncflip/checkpoint-26000/
+model_weights/H200_syncflip/checkpoint-28000/
